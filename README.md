@@ -46,6 +46,38 @@ O processo de desenvolvimento foi estruturado nas seguintes etapas:
 7. Análise estatística descritiva e inferencial.
 8. Visualização e interpretação dos resultados.
 9. Validação científica e documentação dos artefatos.
+## Orquestração do Desenvolvimento Assistido por Inteligência Artificial
+
+O VORTEX foi desenvolvido segundo uma abordagem de colaboração humano–IA (Human-in-the-Loop), na qual a investigadora conduziu a orquestração das etapas de pesquisa e desenvolvimento, utilizando inteligência artificial generativa como ferramenta de apoio técnico e científico.
+
+O workflow foi organizado em ciclos iterativos de definição do problema, implementação, execução, avaliação dos resultados, revisão e refinamento da solução.
+
+| Etapa | Atividade |
+|---|---|
+| Planejamento | Definição dos objetivos, requisitos e critérios de avaliação |
+| Gerenciamento de contexto | Continuidade das informações técnicas e decisões metodológicas |
+| Desenvolvimento assistido | Implementação, revisão e aprimoramento de códigos |
+| Depuração | Identificação e correção de erros computacionais |
+| Validação experimental | Execução das simulações e verificação dos resultados |
+| Análise de dados | Desenvolvimento e revisão dos procedimentos analíticos |
+| Refinamento | Ajuste da solução a partir das evidências experimentais |
+| Documentação | Organização dos artefatos técnicos e científicos |
+
+A orquestração dessas atividades foi conduzida pela investigadora, com supervisão humana sobre as decisões e os resultados produzidos com auxílio da IA. Esse processo não pressupõe a execução autônoma de agentes ou a automatização integral do desenvolvimento.
+
+## Controle de Qualidade e Validação
+
+A qualidade dos artefatos computacionais e científicos foi avaliada por meio de procedimentos iterativos de revisão e validação, incluindo:
+
+- Revisão crítica dos códigos computacionais.
+- Verificação da correspondência entre a formulação matemática e a implementação.
+- Execução de simulações em diferentes cenários experimentais.
+- Verificação da consistência dos registros e indicadores de desempenho.
+- Comparação estatística entre os algoritmos avaliados.
+- Interpretação crítica dos resultados experimentais.
+- Revisão e validação humana da documentação científica.
+
+A responsabilidade pela concepção da proposta, pelas decisões metodológicas, pela avaliação científica dos resultados e pelas conclusões permaneceu sob supervisão humana.
 
 
 ## Resultados
