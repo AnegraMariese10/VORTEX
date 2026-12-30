@@ -16,6 +16,37 @@ Após receber um objeto, a estação base o encaminha para o nó de borda associ
 
 O nó de borda também atua na percepção colaborativa. Ela explora o seu cache para identificar objetos não detectados localmente por veículos próximos e os encaminhando, expandindo seu campo perceptivo e contribuindo para uma visão mais abrangente do ambiente. 
 
+## Stack Tecnológica
+
+| Tecnologia | Aplicação |
+|---|---|
+| C++ | Desenvolvimento e implementação da heurística de escalonamento |
+| OMNeT++ 5.6.2 | Simulação de eventos discretos |
+| Simu5G 1.1.0 | Modelagem das redes veiculares heterogêneas |
+| INET 4.2.2 | Modelagem dos protocolos de comunicação |
+| Veins 5.2 | Integração entre comunicação e mobilidade veicular |
+| SUMO 1.8.0 | Simulação do tráfego e da mobilidade veicular |
+| LaTeX / Overleaf | Documentação e redação científica |
+| Git / GitHub | Versionamento e disponibilização dos artefatos |
+
+## Workflow de Pesquisa e Desenvolvimento
+
+O desenvolvimento do VORTEX foi organizado como um workflow científico e computacional iterativo, integrando investigação bibliográfica, modelagem matemática, desenvolvimento de software, simulação computacional, engenharia de dados, análise estatística e validação experimental.
+
+A concepção da proposta, a pesquisa bibliográfica inicial, as decisões metodológicas e a redação original do manuscrito foram conduzidas pela investigadora. Ferramentas de inteligência artificial generativa foram utilizadas como apoio ao desenvolvimento computacional, à elaboração e revisão de códigos, ao tratamento dos dados, à análise estatística e ao aprimoramento da documentação.
+
+O processo de desenvolvimento foi estruturado nas seguintes etapas:
+
+1. Revisão bibliográfica e identificação das lacunas de investigação.
+2. Modelagem matemática do problema de descarregamento.
+3. Desenvolvimento da heurística de escalonamento.
+4. Implementação e integração ao ambiente de simulação.
+5. Execução das simulações e coleta dos registros experimentais.
+6. Extração, transformação e integração dos dados.
+7. Análise estatística descritiva e inferencial.
+8. Visualização e interpretação dos resultados.
+9. Validação científica e documentação dos artefatos.
+
 
 ## Resultados
 
