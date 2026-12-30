@@ -16,6 +16,8 @@ Após receber um objeto, a estação base o encaminha para o nó de borda associ
 
 O nó de borda também atua na percepção colaborativa. Ela explora o seu cache para identificar objetos não detectados localmente por veículos próximos e os encaminhando, expandindo seu campo perceptivo e contribuindo para uma visão mais abrangente do ambiente. 
 
+Sob a perspectiva do processamento da informação, o fluxo operacional do VORTEX apresenta uma analogia conceitual com a arquitetura medalhão: os fluxos sensoriais representam os dados brutos (Bronze), os objetos detectados e caracterizados representam os dados processados (Silver), e as informações atualizadas e selecionadas para a percepção colaborativa representam dados orientados à aplicação (Gold). No ambiente de simulação, as detecções são representadas por objetos gerados sinteticamente.
+
 ## Stack Tecnológica
 
 | Tecnologia | Aplicação |
