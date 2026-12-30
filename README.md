@@ -86,38 +86,52 @@ Os dados experimentais resultantes das simulações do VORTEX foram submetidos a
 O workflow de tratamento e análise dos dados pode ser representado por uma organização lógica inspirada na arquitetura medalhão, estruturada em três camadas: Bronze, Silver e Gold.
 
 ```mermaid
-flowchart TD
-    A["Simulações computacionais"] --> B["Bronze — Dados brutos"]
-    B --> C["Extração, limpeza e transformação"]
-    C --> D["Silver — Dados tratados e integrados"]
-    D --> E["Agregação e análise estatística"]
-    E --> F["Gold — Indicadores e resultados"]
-    F --> G["Visualização e documentação científica"]
+flowchart LR
+    A["BRONZE<br/>Registros das simulações VORTEX<br/>Objetos, veículos e descarregamentos"]
+
+    B["SILVER<br/>Tratamento e integração<br/>Algoritmos, cenários e destinos Edge/Cloud"]
+
+    C["GOLD<br/>Indicadores de desempenho<br/>Latência, IC 95%, Kruskal-Wallis e Dunn"]
+
+    A --> B --> C
+
+    style A fill:#CD7F32,stroke:#8B4513,color:#000
+    style B fill:#D1D5DB,stroke:#6B7280,color:#000
+    style C fill:#FFD700,stroke:#B8860B,color:#000
 ```
 
-### Bronze — Dados Brutos
+### Bronze — Dados Brutos do VORTEX
 
-- Coleta dos registros gerados pelo ambiente de simulação.
-- Preservação dos dados experimentais originais.
-- Identificação dos cenários, algoritmos e replicações.
+A camada Bronze compreende os registros experimentais originais produzidos durante as simulações, representando as diferentes etapas do ciclo de vida dos objetos no contínuo veículo–Edge–Cloud.
+
+- Registros dos objetos gerados aleatoriamente, representando as detecções realizadas pelos veículos autônomos.
+- Registros do processo de descarregamento (offloading) dos objetos dos veículos para a Edge.
+- Registros de recepção e gerenciamento dos objetos na Edge.
+- Registros de encaminhamento dos objetos da Edge para a Cloud.
+- Registros de envio dos objetos da Edge aos veículos destinatários para percepção colaborativa.
+- Informações sobre mobilidade veicular, cenários experimentais, algoritmos e replicações.
+
+Esses registros constituem as fontes primárias de dados utilizadas nas etapas posteriores de integração, tratamento e análise.
+
 
 ### Silver — Dados Tratados e Integrados
 
-- Extração e transformação dos registros experimentais.
+- Extração e processamento dos registros experimentais em Python.
 - Padronização dos atributos e das unidades de medida.
-- Verificação de consistência dos registros.
-- Tratamento de inconsistências e duplicidades, quando aplicável.
-- Integração e preparação dos conjuntos de dados analíticos.
+- Verificação da consistência dos registros experimentais.
+- Integração dos dados por algoritmo, cenário e replicação.
+- Estratificação dos objetos conforme o destino do descarregamento: Edge ou Cloud.
+- Preparação dos conjuntos de dados para análise comparativa.
 
-### Gold — Dados Analíticos e Resultados
+### Gold — Indicadores e Resultados do VORTEX
 
-- Construção dos indicadores de desempenho.
-- Estatística descritiva e inferencial.
-- Estimação de intervalos de confiança.
-- Comparação estatística dos algoritmos.
-- Construção de tabelas e visualizações científicas.
-- Interpretação dos resultados experimentais.
-
+- Indicadores de desempenho do descarregamento veicular.
+- Distribuições e medianas das latências de descarregamento.
+- Intervalos de confiança de 95%.
+- Teste de Kruskal-Wallis e pós-teste de Dunn.
+- Comparação estatística das estratégias de escalonamento.
+- Construção de gráficos e tabelas científicas.
+  
 Essa organização representa as etapas lógicas do processamento dos dados, favorecendo a rastreabilidade entre os registros originais, os dados tratados e os resultados científicos, sem pressupor a utilização de uma infraestrutura Data Lakehouse.
 
 ## Controle de Qualidade e Validação
