@@ -90,9 +90,24 @@ A responsabilidade pela concepção da proposta, pelas decisões metodológicas,
 
 Considerando os objetos descarregados na borda, o VORTEX apresenta a menor latência mediana, com diferenças estatisticamente significativas em relação aos demais algoritmos ao nível de 5% (teste de Kruskal--Wallis seguido do pós-teste de Dunn). No gráfico da nuvem, as diferenças tornam-se ainda mais evidentes: o VORTEX mantém latência mediana significativamente inferior aos demais algoritmos ao nível de 5%, o que é consistente com a política de priorização de objetos com maior criticidade temporal e com a consequente redução de espera dos objetos que acabam sendo encaminhadas para a nuvem. 
 
-## Pŕoximos Passos
+## Evolução da Pesquisa e Próximos Passos
 
-* Modelos de aprendizado de máquina para prever a seleção dos objetos, baseada nas características.
+O VORTEX integra uma linha de investigação voltada ao gerenciamento inteligente de objetos em redes veiculares heterogêneas, considerando o contínuo veículo–Edge–Cloud.
+
+### Projetos Relacionados
+
+- **VORTEX:** descarregamento adaptativo de objetos detectados por veículos autônomos.
+- **[REVOS-CP](https://github.com/AnegraMariese10/REVOSCP):** escalonamento adaptativo de objetos na Edge para percepção colaborativa veicular.
+- **REVOS-AI (em desenvolvimento):** investigação de técnicas de aprendizado de máquina aplicadas às decisões de escalonamento na percepção colaborativa.
+
+### Perspectivas Futuras
+
+- Aprendizado de máquina aplicado à seleção de objetos.
+- Otimização matemática como referência para o treinamento de modelos.
+- Automação dos pipelines de experimentação e análise de dados.
+- Orquestração de agentes de inteligência artificial.
+- Investigação da aplicabilidade das propostas em redes 6G.
+- Aprimoramento da documentação e da reprodutibilidade científica.
 
 
 
