@@ -59,6 +59,7 @@ O processo de desenvolvimento foi estruturado nas seguintes etapas:
 7. Análise estatística descritiva e inferencial.
 8. Visualização e interpretação dos resultados.
 9. Validação científica e documentação dos artefatos.
+
 ## Orquestração do Desenvolvimento Assistido por Inteligência Artificial
 
 O VORTEX foi desenvolvido segundo uma abordagem de colaboração humano–IA (Human-in-the-Loop), na qual a investigadora conduziu a orquestração das etapas de pesquisa e desenvolvimento, utilizando inteligência artificial generativa como ferramenta de apoio técnico e científico.
@@ -77,6 +78,47 @@ O workflow foi organizado em ciclos iterativos de definição do problema, imple
 | Documentação | Organização dos artefatos técnicos e científicos |
 
 A orquestração dessas atividades foi conduzida pela investigadora, com supervisão humana sobre as decisões e os resultados produzidos com auxílio da IA. Esse processo não pressupõe a execução autônoma de agentes ou a automatização integral do desenvolvimento.
+
+## Pipeline de Engenharia de Dados
+
+Os dados experimentais resultantes das simulações do VORTEX foram submetidos a um processo de extração, transformação e carregamento (ETL), visando à preparação dos conjuntos de dados utilizados nas análises estatísticas.
+
+O workflow de tratamento e análise dos dados pode ser representado por uma organização lógica inspirada na arquitetura medalhão, estruturada em três camadas: Bronze, Silver e Gold.
+
+```mermaid
+flowchart TD
+    A["Simulações computacionais"] --> B["Bronze — Dados brutos"]
+    B --> C["Extração, limpeza e transformação"]
+    C --> D["Silver — Dados tratados e integrados"]
+    D --> E["Agregação e análise estatística"]
+    E --> F["Gold — Indicadores e resultados"]
+    F --> G["Visualização e documentação científica"]
+```
+
+### Bronze — Dados Brutos
+
+- Coleta dos registros gerados pelo ambiente de simulação.
+- Preservação dos dados experimentais originais.
+- Identificação dos cenários, algoritmos e replicações.
+
+### Silver — Dados Tratados e Integrados
+
+- Extração e transformação dos registros experimentais.
+- Padronização dos atributos e das unidades de medida.
+- Verificação de consistência dos registros.
+- Tratamento de inconsistências e duplicidades, quando aplicável.
+- Integração e preparação dos conjuntos de dados analíticos.
+
+### Gold — Dados Analíticos e Resultados
+
+- Construção dos indicadores de desempenho.
+- Estatística descritiva e inferencial.
+- Estimação de intervalos de confiança.
+- Comparação estatística dos algoritmos.
+- Construção de tabelas e visualizações científicas.
+- Interpretação dos resultados experimentais.
+
+Essa organização representa as etapas lógicas do processamento dos dados, favorecendo a rastreabilidade entre os registros originais, os dados tratados e os resultados científicos, sem pressupor a utilização de uma infraestrutura Data Lakehouse.
 
 ## Controle de Qualidade e Validação
 
