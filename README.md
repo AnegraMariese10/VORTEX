@@ -28,6 +28,19 @@ O nó de borda também atua na percepção colaborativa. Ela explora o seu cache
 | SUMO 1.8.0 | Simulação do tráfego e da mobilidade veicular |
 | LaTeX / Overleaf | Documentação e redação científica |
 | Git / GitHub | Versionamento e disponibilização dos artefatos |
+| Python | Engenharia de dados, processamento numérico e análise estatística |
+| Google Colab | Ambiente de desenvolvimento e execução das análises computacionais |
+| Google Drive | Armazenamento e organização dos dados e notebooks experimentais |
+| Pandas | Manipulação, integração e transformação dos dados |
+| NumPy | Processamento numérico e operações matriciais |
+| SciPy | Métodos estatísticos e computação científica |
+| Pingouin | Análise estatística |
+| Statsmodels | Modelagem estatística e análise inferencial |
+| scikit-posthocs | Testes de comparações múltiplas |
+| Matplotlib | Visualização científica de dados |
+| Seaborn | Visualização estatística |
+| Plotly Express | Visualizações interativas |
+| Statannot | Anotações de significância estatística em gráficos |
 
 ## Workflow de Pesquisa e Desenvolvimento
 
